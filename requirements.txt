@@ -1,8 +1,8 @@
+streamlit
 pandas
 numpy
-seaborn
-matplotlib
-streamlit
 scikit-learn
-imblearn
+matplotlib
+seaborn
 imbalanced-learn
+altair
